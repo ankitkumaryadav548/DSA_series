@@ -57,3 +57,6 @@ int main()
 
     return 0;
 }
+
+
+// Heapify is a process of rearranging elements in a binary heap to maintain the Min Heap or Max Heap property.
